@@ -1,0 +1,5502 @@
+[
+  {
+    "id": 1,
+    "question": "Hisoblang: 3 × 8 + 10² = ?",
+    "options": [
+      "145",
+      "149",
+      "124",
+      "117"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 2,
+    "question": "Hozir bolaning yoshi 16, otasining yoshi 39. 14 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "51",
+      "37",
+      "36",
+      "53"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 3,
+    "question": "x² − 4x − 77 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-5",
+      "17",
+      "11",
+      "9"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 4,
+    "question": "Hozir bolaning yoshi 11, otasining yoshi 32. 14 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "30",
+      "36",
+      "62",
+      "46"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 5,
+    "question": "910 sonini 2 ga bo'lganda hosil bo'lgan natijani toping.",
+    "options": [
+      "455",
+      "432",
+      "473",
+      "415"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 6,
+    "question": "Tomonlari 16 sm va 22 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "328",
+      "352",
+      "324",
+      "362"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 7,
+    "question": "Narxi 63000 so'm bo'lgan tovarga 10% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "57317",
+      "56700",
+      "49653",
+      "50521"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 8,
+    "question": "10:12 = 5:? proporsiyada noma'lum sonni toping.",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "2"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 9,
+    "question": "x² + 6x − 55 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "0",
+      "8",
+      "-3",
+      "5"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 10,
+    "question": "7³ ni hisoblang.",
+    "options": [
+      "351",
+      "411",
+      "333",
+      "343"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 11,
+    "question": "430 soni 20% ning nechchi qismi 86 ga teng ekanini hisobga olmasdan: 430 ning 20% qancha bo'ladi?",
+    "options": [
+      "88",
+      "74",
+      "86",
+      "101"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 12,
+    "question": "785 soni 25% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "1071",
+      "984",
+      "1017",
+      "981"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 13,
+    "question": "Hozir bolaning yoshi 9, otasining yoshi 39. 12 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "66",
+      "51",
+      "63",
+      "62"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 14,
+    "question": "Hisoblang: (6 + 9) × 4 − 9 = ?",
+    "options": [
+      "54",
+      "64",
+      "51",
+      "43"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 15,
+    "question": "8² ni hisoblang.",
+    "options": [
+      "75",
+      "47",
+      "64",
+      "73"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 16,
+    "question": "9 va 5 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "51",
+      "49",
+      "45",
+      "44"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 17,
+    "question": "x² − 7x − 8 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "8",
+      "7",
+      "0",
+      "11"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 18,
+    "question": "Hisoblang: (8 + 3) × 11 − 10 = ?",
+    "options": [
+      "113",
+      "92",
+      "111",
+      "128"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 19,
+    "question": "Birinchi hadi 4, ayirmasi 7 bo'lgan arifmetik progressiyaning dastlabki 13 ta hadi yig'indisini toping.",
+    "options": [
+      "499",
+      "598",
+      "517",
+      "585"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 20,
+    "question": "Asosi 28 sm, balandligi 16 sm bo'lgan uchburchakning yuzini toping (sm²).",
+    "options": [
+      "245",
+      "202",
+      "213",
+      "224"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 21,
+    "question": "12, 23, 34, 45, ... arifmetik progressiyaning 17-hadini toping.",
+    "options": [
+      "157",
+      "173",
+      "210",
+      "188"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 22,
+    "question": "Hisoblang: 6 × 17 + 3² = ?",
+    "options": [
+      "127",
+      "126",
+      "111",
+      "117"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 23,
+    "question": "x² + 21x + 110 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "5",
+      "-9",
+      "-13",
+      "-10"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 24,
+    "question": "104 sonini 3:5 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 3<5 bo'lsa 3 ulushni toping)?",
+    "options": [
+      "45",
+      "39",
+      "29",
+      "42"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 25,
+    "question": "51 va 77 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "-2"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 26,
+    "question": "2x + (-3) = 25 tenglamani yeching. x = ?",
+    "options": [
+      "3",
+      "14",
+      "7",
+      "31"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 27,
+    "question": "Asosi 14 sm, balandligi 6 sm bo'lgan uchburchakning yuzini toping (sm²).",
+    "options": [
+      "44",
+      "39",
+      "29",
+      "42"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 28,
+    "question": "43 va 21 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+    "options": [
+      "1",
+      "-1",
+      "2",
+      "-2"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 29,
+    "question": "105 km masofani 3 soatda bosib o'tgan avtomobilning tezligini toping (km/soat).",
+    "options": [
+      "44",
+      "35",
+      "30",
+      "40"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 30,
+    "question": "Hisoblang: (16 − 10) × (4 + 11) = ?",
+    "options": [
+      "102",
+      "101",
+      "93",
+      "90"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 31,
+    "question": "17, 20, 23, 26, ... arifmetik progressiyaning 12-hadini toping.",
+    "options": [
+      "53",
+      "50",
+      "43",
+      "59"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 32,
+    "question": "Asosi 14 sm, balandligi 14 sm bo'lgan uchburchakning yuzini toping (sm²).",
+    "options": [
+      "109",
+      "107",
+      "98",
+      "121"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 33,
+    "question": "Hisoblang: 14 × 16 + 9² = ?",
+    "options": [
+      "292",
+      "345",
+      "277",
+      "305"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 34,
+    "question": "10x + 5 = -15 tenglamani yeching. x = ?",
+    "options": [
+      "3",
+      "-6",
+      "1",
+      "-2"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 35,
+    "question": "Avtomobil 60 km/soat tezlik bilan 6 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "340",
+      "318",
+      "309",
+      "360"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 36,
+    "question": "4² ni hisoblang.",
+    "options": [
+      "16",
+      "13",
+      "14",
+      "18"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 37,
+    "question": "Tomoni 7 sm bo'lgan kvadratning yuzini toping (sm²).",
+    "options": [
+      "35",
+      "46",
+      "48",
+      "49"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 38,
+    "question": "8:4 = 20:? proporsiyada noma'lum sonni toping.",
+    "options": [
+      "9",
+      "12",
+      "11",
+      "10"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 39,
+    "question": "15 va 30 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "19",
+      "30",
+      "41",
+      "39"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 40,
+    "question": "Hisoblang: 12² − 5 × 15 = ?",
+    "options": [
+      "82",
+      "54",
+      "69",
+      "85"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 41,
+    "question": "Hozir bolaning yoshi 8, otasining yoshi 36. 7 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "43",
+      "39",
+      "52",
+      "49"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 42,
+    "question": "Tomonlari 26 sm va 11 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "242",
+      "286",
+      "312",
+      "303"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 43,
+    "question": "12x + (2) = -106 tenglamani yeching. x = ?",
+    "options": [
+      "-9",
+      "-22",
+      "-10",
+      "-1"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 44,
+    "question": "∛27 ni hisoblang (kub ildiz).",
+    "options": [
+      "2",
+      "5",
+      "4",
+      "27"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 45,
+    "question": "2x − 110 = -120 tenglamani yeching. x = ?",
+    "options": [
+      "-8",
+      "-9",
+      "1",
+      "-5"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 46,
+    "question": "Narxi 44000 so'm bo'lgan tovarga 40% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "26400",
+      "27357",
+      "24057",
+      "26579"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 47,
+    "question": "256 sonini 2 ga bo'lganda hosil bo'lgan natijani toping.",
+    "options": [
+      "150",
+      "118",
+      "128",
+      "106"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 48,
+    "question": "x² − 21x + 108 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "15",
+      "29",
+      "-5",
+      "12"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 49,
+    "question": "Tomonlari 7 sm va 14 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "108",
+      "116",
+      "91",
+      "98"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 50,
+    "question": "Hisoblang: 8 × 17 + 6² = ?",
+    "options": [
+      "172",
+      "179",
+      "153",
+      "148"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 51,
+    "question": "1, 3, 9, ... geometrik progressiyaning 6-hadini toping.",
+    "options": [
+      "243",
+      "194",
+      "176",
+      "290"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 52,
+    "question": "10x + 6 = -64 tenglamani yeching. x = ?",
+    "options": [
+      "-8",
+      "-3",
+      "4",
+      "-7"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 53,
+    "question": "652 soni 25% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "775",
+      "769",
+      "815",
+      "891"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 54,
+    "question": "5:10 = 18:? proporsiyada noma'lum sonni toping.",
+    "options": [
+      "47",
+      "28",
+      "43",
+      "36"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 55,
+    "question": "Narxi 89000 so'm bo'lgan tovarga 25% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "71334",
+      "59952",
+      "58732",
+      "66750"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 56,
+    "question": "O'lchamlari 8×15×14 (sm) bo'lgan to'g'ri burchakli parallelepipedning hajmini toping (sm³).",
+    "options": [
+      "1983",
+      "1680",
+      "1499",
+      "1391"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 57,
+    "question": "12x − 26 = 46 tenglamani yeching. x = ?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "11"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 58,
+    "question": "Avtomobil 69 km/soat tezlik bilan 5 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "345",
+      "351",
+      "302",
+      "344"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 59,
+    "question": "∛125 ni hisoblang (kub ildiz).",
+    "options": [
+      "7",
+      "9",
+      "125",
+      "6"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 60,
+    "question": "108 sonini 4:8 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 4<8 bo'lsa 4 ulushni toping)?",
+    "options": [
+      "28",
+      "24",
+      "43",
+      "36"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 61,
+    "question": "x² + 1x − 6 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "-5"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 62,
+    "question": "78 sonini 9:4 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 9<4 bo'lsa 9 ulushni toping)?",
+    "options": [
+      "32",
+      "33",
+      "24",
+      "31"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 63,
+    "question": "450 soni 75% ning nechchi qismi 337 ga teng ekanini hisobga olmasdan: 450 ning 75% qancha bo'ladi?",
+    "options": [
+      "387",
+      "385",
+      "352",
+      "337"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 64,
+    "question": "√144 ni hisoblang.",
+    "options": [
+      "18",
+      "144",
+      "9",
+      "6"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 65,
+    "question": "11x + (0) = 55 tenglamani yeching. x = ?",
+    "options": [
+      "5",
+      "3",
+      "13",
+      "-3"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 66,
+    "question": "Hisoblang: 7 × 11 − 2 × 10 = ?",
+    "options": [
+      "69",
+      "48",
+      "57",
+      "58"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 67,
+    "question": "Hisoblang: 14² − 10 × 14 = ?",
+    "options": [
+      "68",
+      "59",
+      "51",
+      "56"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 68,
+    "question": "Hozir bolaning yoshi 10, otasining yoshi 37. 3 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "42",
+      "38",
+      "40",
+      "39"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 69,
+    "question": "√361 ni hisoblang.",
+    "options": [
+      "18",
+      "24",
+      "17",
+      "361"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 70,
+    "question": "Birinchi hadi 4, ayirmasi 4 bo'lgan arifmetik progressiyaning dastlabki 11 ta hadi yig'indisini toping.",
+    "options": [
+      "265",
+      "264",
+      "305",
+      "244"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 71,
+    "question": "∛512 ni hisoblang (kub ildiz).",
+    "options": [
+      "14",
+      "512",
+      "12",
+      "6"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 72,
+    "question": "O'lchamlari 3×9×4 (sm) bo'lgan to'g'ri burchakli parallelepipedning hajmini toping (sm³).",
+    "options": [
+      "108",
+      "119",
+      "136",
+      "133"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 73,
+    "question": "Hisoblang: 13² − 4 × 5 = ?",
+    "options": [
+      "156",
+      "150",
+      "120",
+      "149"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 74,
+    "question": "Tomonlari 30 sm va 29 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "751",
+      "826",
+      "902",
+      "870"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 75,
+    "question": "Hisoblang: (3 + 12) × 8 − 6 = ?",
+    "options": [
+      "127",
+      "95",
+      "114",
+      "121"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 76,
+    "question": "779 soni 20% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "934",
+      "1014",
+      "855",
+      "911"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 77,
+    "question": "Birinchi hadi 8, ayirmasi 10 bo'lgan arifmetik progressiyaning dastlabki 7 ta hadi yig'indisini toping.",
+    "options": [
+      "266",
+      "219",
+      "309",
+      "259"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 78,
+    "question": "7x − 90 = 43 tenglamani yeching. x = ?",
+    "options": [
+      "14",
+      "40",
+      "-4",
+      "19"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 79,
+    "question": "26 va 19 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "479",
+      "494",
+      "404",
+      "578"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 80,
+    "question": "x² + 4x − 21 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-2",
+      "4",
+      "-3",
+      "3"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 81,
+    "question": "58 va 77 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+    "options": [
+      "3",
+      "1",
+      "5",
+      "-1"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 82,
+    "question": "Asosi 8 sm, balandligi 16 sm bo'lgan uchburchakning yuzini toping (sm²).",
+    "options": [
+      "47",
+      "64",
+      "60",
+      "70"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 83,
+    "question": "Hisoblang: 5 × 7 + 6² = ?",
+    "options": [
+      "61",
+      "68",
+      "71",
+      "84"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 84,
+    "question": "x² − 2x − 80 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "10",
+      "1",
+      "25",
+      "17"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 85,
+    "question": "Hozir bolaning yoshi 14, otasining yoshi 34. 14 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "48",
+      "31",
+      "41",
+      "38"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 86,
+    "question": "31 va 61 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "-1"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 87,
+    "question": "482 soni 20% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "578",
+      "519",
+      "571",
+      "550"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 88,
+    "question": "4, 12, 36, ... geometrik progressiyaning 4-hadini toping.",
+    "options": [
+      "91",
+      "84",
+      "79",
+      "108"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 89,
+    "question": "x² − 13x + 40 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "13",
+      "16",
+      "14",
+      "8"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 90,
+    "question": "Hisoblang: 8 × 6 − 2 × 2 = ?",
+    "options": [
+      "44",
+      "54",
+      "55",
+      "36"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 91,
+    "question": "Hozir bolaning yoshi 8, otasining yoshi 29. 9 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "36",
+      "38",
+      "26",
+      "45"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 92,
+    "question": "15, 24, 33, 42, ... arifmetik progressiyaning 18-hadini toping.",
+    "options": [
+      "174",
+      "197",
+      "168",
+      "176"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 93,
+    "question": "Tomoni 22 sm bo'lgan kvadratning yuzini toping (sm²).",
+    "options": [
+      "416",
+      "484",
+      "494",
+      "384"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 94,
+    "question": "7, 19, 31, 43, ... arifmetik progressiyaning 16-hadini toping.",
+    "options": [
+      "159",
+      "192",
+      "187",
+      "173"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 95,
+    "question": "Hisoblang: (2 − 4) × (6 + 5) = ?",
+    "options": [
+      "-19",
+      "-22",
+      "-25",
+      "-18"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 96,
+    "question": "Hisoblang: 14² − 12 × 5 = ?",
+    "options": [
+      "145",
+      "120",
+      "161",
+      "136"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 97,
+    "question": "x² − 1x − 2 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-4",
+      "2",
+      "1",
+      "-1"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 98,
+    "question": "4³ ni hisoblang.",
+    "options": [
+      "64",
+      "74",
+      "72",
+      "67"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 99,
+    "question": "√121 ni hisoblang.",
+    "options": [
+      "15",
+      "13",
+      "12",
+      "121"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 100,
+    "question": "Hozir bolaning yoshi 11, otasining yoshi 36. 10 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "40",
+      "50",
+      "46",
+      "49"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 101,
+    "question": "√81 ni hisoblang.",
+    "options": [
+      "14",
+      "6",
+      "5",
+      "81"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 102,
+    "question": "Asosi 11 sm, balandligi 4 sm bo'lgan uchburchakning yuzini toping (sm²).",
+    "options": [
+      "22",
+      "26",
+      "17",
+      "14"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 103,
+    "question": "Hozir bolaning yoshi 12, otasining yoshi 36. 14 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "60",
+      "50",
+      "43",
+      "46"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 104,
+    "question": "Hisoblang: (5 − 11) × (8 + 4) = ?",
+    "options": [
+      "-82",
+      "-81",
+      "-72",
+      "-89"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 105,
+    "question": "Agar bir sonning 25% i 73 ga teng bo'lsa, shu son nechchiga teng?",
+    "options": [
+      "292",
+      "322",
+      "262",
+      "335"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 106,
+    "question": "Hisoblang: (2 + 16) × 11 − 11 = ?",
+    "options": [
+      "154",
+      "152",
+      "196",
+      "187"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 107,
+    "question": "Tomonlari 16 sm va 29 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "509",
+      "464",
+      "514",
+      "526"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 108,
+    "question": "Hisoblang: 20 × 19 − 5 × 11 = ?",
+    "options": [
+      "320",
+      "315",
+      "295",
+      "325"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 109,
+    "question": "x² + 8x + 12 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-1",
+      "-2",
+      "-4",
+      "-8"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 110,
+    "question": "Hisoblang: 12² − 4 × 10 = ?",
+    "options": [
+      "112",
+      "85",
+      "104",
+      "111"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 111,
+    "question": "3, 9, 27, ... geometrik progressiyaning 5-hadini toping.",
+    "options": [
+      "265",
+      "202",
+      "284",
+      "243"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 112,
+    "question": "14³ ni hisoblang.",
+    "options": [
+      "2972",
+      "2688",
+      "3234",
+      "2744"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 113,
+    "question": "Tomoni 9 sm bo'lgan kvadratning yuzini toping (sm²).",
+    "options": [
+      "81",
+      "62",
+      "100",
+      "75"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 114,
+    "question": "4:8 = 6:? proporsiyada noma'lum sonni toping.",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "15"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 115,
+    "question": "Hisoblang: (17 + 15) × 5 − 3 = ?",
+    "options": [
+      "161",
+      "184",
+      "180",
+      "157"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 116,
+    "question": "Avtomobil 50 km/soat tezlik bilan 8 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "400",
+      "465",
+      "421",
+      "329"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 117,
+    "question": "Birinchi hadi 10, ayirmasi 9 bo'lgan arifmetik progressiyaning dastlabki 15 ta hadi yig'indisini toping.",
+    "options": [
+      "1279",
+      "1095",
+      "926",
+      "1125"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 118,
+    "question": "x² − 19x + 84 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-2",
+      "17",
+      "20",
+      "12"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 119,
+    "question": "√400 ni hisoblang.",
+    "options": [
+      "400",
+      "27",
+      "18",
+      "12"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 120,
+    "question": "Tomonlari 30 sm va 16 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "419",
+      "480",
+      "549",
+      "554"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 121,
+    "question": "Narxi 34000 so'm bo'lgan tovarga 20% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "29498",
+      "23893",
+      "27200",
+      "24705"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 122,
+    "question": "11x + (5) = -160 tenglamani yeching. x = ?",
+    "options": [
+      "-32",
+      "-9",
+      "-15",
+      "-12"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 123,
+    "question": "2, 6, 18, ... geometrik progressiyaning 6-hadini toping.",
+    "options": [
+      "486",
+      "539",
+      "470",
+      "394"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 124,
+    "question": "x² − 6x − 7 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "3",
+      "19",
+      "16",
+      "7"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 125,
+    "question": "16 va 27 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "388",
+      "432",
+      "344",
+      "357"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 126,
+    "question": "7² ni hisoblang.",
+    "options": [
+      "61",
+      "56",
+      "49",
+      "37"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 127,
+    "question": "Hisoblang: 16 × 6 − 6 × 4 = ?",
+    "options": [
+      "72",
+      "84",
+      "67",
+      "86"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 128,
+    "question": "Hisoblang: (4 + 12) × 6 − 7 = ?",
+    "options": [
+      "103",
+      "71",
+      "89",
+      "106"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 129,
+    "question": "8x + (2) = 162 tenglamani yeching. x = ?",
+    "options": [
+      "37",
+      "21",
+      "-1",
+      "20"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 130,
+    "question": "12³ ni hisoblang.",
+    "options": [
+      "2059",
+      "1728",
+      "1453",
+      "1697"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 131,
+    "question": "Hozir bolaning yoshi 13, otasining yoshi 38. 11 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "59",
+      "49",
+      "63",
+      "56"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 132,
+    "question": "∛1000 ni hisoblang (kub ildiz).",
+    "options": [
+      "5",
+      "1000",
+      "3",
+      "12"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 133,
+    "question": "x² + 11x + 18 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-8",
+      "-2",
+      "4",
+      "-3"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 134,
+    "question": "2:12 = 11:? proporsiyada noma'lum sonni toping.",
+    "options": [
+      "66",
+      "68",
+      "53",
+      "49"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 135,
+    "question": "24 va 12 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "23",
+      "22",
+      "14",
+      "24"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 136,
+    "question": "Birinchi hadi 5, ayirmasi 3 bo'lgan arifmetik progressiyaning dastlabki 9 ta hadi yig'indisini toping.",
+    "options": [
+      "178",
+      "155",
+      "153",
+      "164"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 137,
+    "question": "Tomonlari 8 sm, 14 sm va 8 sm bo'lgan uchburchakning perimetrini toping (sm).",
+    "options": [
+      "32",
+      "29",
+      "26",
+      "30"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 138,
+    "question": "2x + 25 = 51 tenglamani yeching. x = ?",
+    "options": [
+      "0",
+      "30",
+      "13",
+      "15"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 139,
+    "question": "12x + (36) = 108 tenglamani yeching. x = ?",
+    "options": [
+      "6",
+      "16",
+      "11",
+      "8"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 140,
+    "question": "Tomonlari 13 sm va 30 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "416",
+      "390",
+      "368",
+      "386"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 141,
+    "question": "18, 29, 40, 51, ... arifmetik progressiyaning 6-hadini toping.",
+    "options": [
+      "67",
+      "89",
+      "70",
+      "73"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 142,
+    "question": "8x + (24) = -32 tenglamani yeching. x = ?",
+    "options": [
+      "-12",
+      "-10",
+      "-7",
+      "-16"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 143,
+    "question": "Hozir bolaning yoshi 16, otasining yoshi 45. 5 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "47",
+      "53",
+      "57",
+      "50"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 144,
+    "question": "75 sonini 3:2 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 3<2 bo'lsa 3 ulushni toping)?",
+    "options": [
+      "30",
+      "33",
+      "25",
+      "21"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 145,
+    "question": "Birinchi hadi 10, ayirmasi 3 bo'lgan arifmetik progressiyaning dastlabki 14 ta hadi yig'indisini toping.",
+    "options": [
+      "375",
+      "478",
+      "413",
+      "403"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 146,
+    "question": "Narxi 25000 so'm bo'lgan tovarga 15% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "21218",
+      "20015",
+      "23705",
+      "21250"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 147,
+    "question": "3² ni hisoblang.",
+    "options": [
+      "13",
+      "9",
+      "17",
+      "10"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 148,
+    "question": "Avtomobil 88 km/soat tezlik bilan 4 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "352",
+      "372",
+      "405",
+      "409"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 149,
+    "question": "Agar bir sonning 10% i 24 ga teng bo'lsa, shu son nechchiga teng?",
+    "options": [
+      "239",
+      "240",
+      "202",
+      "291"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 150,
+    "question": "Hisoblang: (14 − 13) × (9 + 10) = ?",
+    "options": [
+      "20",
+      "17",
+      "18",
+      "19"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 151,
+    "question": "778 sonini 2 ga bo'lganda hosil bo'lgan natijani toping.",
+    "options": [
+      "389",
+      "428",
+      "327",
+      "345"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 152,
+    "question": "√25 ni hisoblang.",
+    "options": [
+      "25",
+      "3",
+      "7",
+      "8"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 153,
+    "question": "659 soni 25% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "729",
+      "744",
+      "823",
+      "765"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 154,
+    "question": "Tomoni 29 sm bo'lgan kvadratning yuzini toping (sm²).",
+    "options": [
+      "841",
+      "758",
+      "835",
+      "753"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 155,
+    "question": "Hisoblang: (18 + 7) × 2 − 10 = ?",
+    "options": [
+      "29",
+      "38",
+      "33",
+      "40"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 156,
+    "question": "Hisoblang: (18 + 17) × 3 − 2 = ?",
+    "options": [
+      "81",
+      "82",
+      "103",
+      "123"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 157,
+    "question": "148 km masofani 2 soatda bosib o'tgan avtomobilning tezligini toping (km/soat).",
+    "options": [
+      "66",
+      "86",
+      "74",
+      "69"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 158,
+    "question": "Hisoblang: 16² − 18 × 10 = ?",
+    "options": [
+      "76",
+      "94",
+      "82",
+      "93"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 159,
+    "question": "Avtomobil 78 km/soat tezlik bilan 5 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "449",
+      "390",
+      "447",
+      "362"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 160,
+    "question": "3:12 = 4:? proporsiyada noma'lum sonni toping.",
+    "options": [
+      "16",
+      "20",
+      "22",
+      "21"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 161,
+    "question": "∛64 ni hisoblang (kub ildiz).",
+    "options": [
+      "7",
+      "64",
+      "2",
+      "5"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 162,
+    "question": "24 va 14 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "185",
+      "181",
+      "134",
+      "168"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 163,
+    "question": "460 soni 30% ning nechchi qismi 138 ga teng ekanini hisobga olmasdan: 460 ning 30% qancha bo'ladi?",
+    "options": [
+      "150",
+      "162",
+      "128",
+      "138"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 164,
+    "question": "x² − 4x − 96 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "12",
+      "25",
+      "24",
+      "27"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 165,
+    "question": "753 sonini 3 ga bo'lganda hosil bo'lgan natijani toping.",
+    "options": [
+      "284",
+      "232",
+      "251",
+      "262"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 166,
+    "question": "Asosi 10 sm, balandligi 12 sm bo'lgan uchburchakning yuzini toping (sm²).",
+    "options": [
+      "59",
+      "77",
+      "60",
+      "74"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 167,
+    "question": "60 sonini 8:4 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 8<4 bo'lsa 8 ulushni toping)?",
+    "options": [
+      "28",
+      "20",
+      "18",
+      "25"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 168,
+    "question": "10x + (6) = 66 tenglamani yeching. x = ?",
+    "options": [
+      "6",
+      "15",
+      "-4",
+      "5"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 169,
+    "question": "1, 2, 4, ... geometrik progressiyaning 7-hadini toping.",
+    "options": [
+      "81",
+      "64",
+      "61",
+      "66"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 170,
+    "question": "Birinchi hadi 2, ayirmasi 10 bo'lgan arifmetik progressiyaning dastlabki 7 ta hadi yig'indisini toping.",
+    "options": [
+      "230",
+      "224",
+      "239",
+      "259"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 171,
+    "question": "8, 20, 32, 44, ... arifmetik progressiyaning 12-hadini toping.",
+    "options": [
+      "156",
+      "140",
+      "167",
+      "145"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 172,
+    "question": "Birinchi hadi 7, ayirmasi 5 bo'lgan arifmetik progressiyaning dastlabki 5 ta hadi yig'indisini toping.",
+    "options": [
+      "103",
+      "106",
+      "73",
+      "85"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 173,
+    "question": "Asosi 12 sm, balandligi 11 sm bo'lgan uchburchakning yuzini toping (sm²).",
+    "options": [
+      "70",
+      "66",
+      "54",
+      "64"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 174,
+    "question": "Hisoblang: 17² − 7 × 12 = ?",
+    "options": [
+      "211",
+      "220",
+      "161",
+      "205"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 175,
+    "question": "208 sonini 9:7 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 9<7 bo'lsa 9 ulushni toping)?",
+    "options": [
+      "92",
+      "70",
+      "91",
+      "89"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 176,
+    "question": "Hisoblang: 2 × 4 + 5² = ?",
+    "options": [
+      "33",
+      "24",
+      "37",
+      "38"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 177,
+    "question": "4x + (15) = 83 tenglamani yeching. x = ?",
+    "options": [
+      "18",
+      "2",
+      "17",
+      "19"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 178,
+    "question": "Tomonlari 11 sm va 5 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "58",
+      "55",
+      "41",
+      "61"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 179,
+    "question": "11³ ni hisoblang.",
+    "options": [
+      "1367",
+      "1155",
+      "1137",
+      "1331"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 180,
+    "question": "Hisoblang: 5² − 14 × 3 = ?",
+    "options": [
+      "-17",
+      "-23",
+      "-18",
+      "-12"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 181,
+    "question": "Narxi 47000 so'm bo'lgan tovarga 30% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "32900",
+      "36887",
+      "30072",
+      "33809"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 182,
+    "question": "3, 6, 12, ... geometrik progressiyaning 6-hadini toping.",
+    "options": [
+      "100",
+      "96",
+      "71",
+      "112"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 183,
+    "question": "x² − 9x + 20 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-1",
+      "-2",
+      "5",
+      "0"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 184,
+    "question": "Avtomobil 51 km/soat tezlik bilan 8 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "412",
+      "408",
+      "357",
+      "450"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 185,
+    "question": "18 va 5 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "68",
+      "81",
+      "90",
+      "91"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 186,
+    "question": "20, 26, 32, 38, ... arifmetik progressiyaning 16-hadini toping.",
+    "options": [
+      "132",
+      "87",
+      "110",
+      "93"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 187,
+    "question": "519 sonini 3 ga bo'lganda hosil bo'lgan natijani toping.",
+    "options": [
+      "142",
+      "161",
+      "158",
+      "173"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 188,
+    "question": "54 sonini 4:5 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 4<5 bo'lsa 4 ulushni toping)?",
+    "options": [
+      "33",
+      "18",
+      "29",
+      "24"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 189,
+    "question": "6x + (-17) = 31 tenglamani yeching. x = ?",
+    "options": [
+      "4",
+      "16",
+      "8",
+      "5"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 190,
+    "question": "3x + 4 = -23 tenglamani yeching. x = ?",
+    "options": [
+      "-1",
+      "-6",
+      "-9",
+      "-3"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 191,
+    "question": "510 soni 65% ning nechchi qismi 331 ga teng ekanini hisobga olmasdan: 510 ning 65% qancha bo'ladi?",
+    "options": [
+      "310",
+      "326",
+      "331",
+      "336"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 192,
+    "question": "30 va 14 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "228",
+      "210",
+      "236",
+      "202"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 193,
+    "question": "26 va 88 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+    "options": [
+      "6",
+      "-1",
+      "1",
+      "2"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 194,
+    "question": "Hisoblang: (19 − 6) × (4 + 12) = ?",
+    "options": [
+      "208",
+      "188",
+      "222",
+      "191"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 195,
+    "question": "Hozir bolaning yoshi 10, otasining yoshi 39. 4 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "49",
+      "40",
+      "44",
+      "43"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 196,
+    "question": "280 soni 5% ning nechchi qismi 14 ga teng ekanini hisobga olmasdan: 280 ning 5% qancha bo'ladi?",
+    "options": [
+      "9",
+      "10",
+      "14",
+      "16"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 197,
+    "question": "290 soni 25% ning nechchi qismi 72 ga teng ekanini hisobga olmasdan: 290 ning 25% qancha bo'ladi?",
+    "options": [
+      "80",
+      "69",
+      "72",
+      "59"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 198,
+    "question": "√100 ni hisoblang.",
+    "options": [
+      "13",
+      "100",
+      "15",
+      "12"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 199,
+    "question": "Tomoni 10 sm bo'lgan kvadratning yuzini toping (sm²).",
+    "options": [
+      "86",
+      "95",
+      "100",
+      "78"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 200,
+    "question": "6x − 168 = -234 tenglamani yeching. x = ?",
+    "options": [
+      "-11",
+      "-22",
+      "-21",
+      "4"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 201,
+    "question": "11x − 8 = 102 tenglamani yeching. x = ?",
+    "options": [
+      "10",
+      "22",
+      "4",
+      "18"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 202,
+    "question": "126 sonini 8:6 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 8<6 bo'lsa 8 ulushni toping)?",
+    "options": [
+      "62",
+      "42",
+      "70",
+      "54"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 203,
+    "question": "Narxi 40000 so'm bo'lgan tovarga 20% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "32000",
+      "34956",
+      "28381",
+      "35182"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 204,
+    "question": "18 va 27 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "60",
+      "61",
+      "48",
+      "54"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 205,
+    "question": "x² + 2x − 80 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "11",
+      "8",
+      "5",
+      "-1"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 206,
+    "question": "7 va 19 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "105",
+      "117",
+      "116",
+      "133"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 207,
+    "question": "Avtomobil 93 km/soat tezlik bilan 3 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "279",
+      "257",
+      "323",
+      "310"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 208,
+    "question": "Hisoblang: (20 + 20) × 12 − 2 = ?",
+    "options": [
+      "478",
+      "444",
+      "496",
+      "502"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 209,
+    "question": "Hozir bolaning yoshi 9, otasining yoshi 33. 5 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "34",
+      "33",
+      "38",
+      "37"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 210,
+    "question": "Birinchi hadi 1, ayirmasi 6 bo'lgan arifmetik progressiyaning dastlabki 12 ta hadi yig'indisini toping.",
+    "options": [
+      "408",
+      "476",
+      "384",
+      "418"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 211,
+    "question": "2² ni hisoblang.",
+    "options": [
+      "-6",
+      "3",
+      "1",
+      "4"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 212,
+    "question": "7x − 35 = 35 tenglamani yeching. x = ?",
+    "options": [
+      "10",
+      "0",
+      "4",
+      "12"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 213,
+    "question": "218 sonini 2 ga bo'lganda hosil bo'lgan natijani toping.",
+    "options": [
+      "91",
+      "125",
+      "109",
+      "122"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 214,
+    "question": "10 va 18 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "89",
+      "90",
+      "109",
+      "112"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 215,
+    "question": "10x + 20 = 120 tenglamani yeching. x = ?",
+    "options": [
+      "-3",
+      "5",
+      "24",
+      "10"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 216,
+    "question": "160 sonini 9:7 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 9<7 bo'lsa 9 ulushni toping)?",
+    "options": [
+      "81",
+      "60",
+      "70",
+      "55"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 217,
+    "question": "40 va 57 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+    "options": [
+      "-3",
+      "4",
+      "5",
+      "1"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 218,
+    "question": "Hisoblang: 14 × 5 + 7² = ?",
+    "options": [
+      "137",
+      "145",
+      "119",
+      "95"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 219,
+    "question": "Hisoblang: (9 + 11) × 3 − 5 = ?",
+    "options": [
+      "60",
+      "58",
+      "55",
+      "66"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 220,
+    "question": "Avtomobil 81 km/soat tezlik bilan 3 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "273",
+      "278",
+      "243",
+      "253"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 221,
+    "question": "x² − 11x + 18 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "21",
+      "2",
+      "23",
+      "9"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 222,
+    "question": "897 soni 50% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "1506",
+      "1384",
+      "1345",
+      "1363"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 223,
+    "question": "12² ni hisoblang.",
+    "options": [
+      "133",
+      "126",
+      "144",
+      "160"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 224,
+    "question": "Narxi 32000 so'm bo'lgan tovarga 25% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "24063",
+      "22320",
+      "24000",
+      "21845"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 225,
+    "question": "15² ni hisoblang.",
+    "options": [
+      "264",
+      "231",
+      "208",
+      "225"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 226,
+    "question": "Narxi 67000 so'm bo'lgan tovarga 15% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "56950",
+      "57500",
+      "56186",
+      "50136"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 227,
+    "question": "√9 ni hisoblang.",
+    "options": [
+      "5",
+      "9",
+      "6",
+      "4"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 228,
+    "question": "x² − 9x − 22 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-2",
+      "22",
+      "11",
+      "18"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 229,
+    "question": "10x + (7) = 107 tenglamani yeching. x = ?",
+    "options": [
+      "10",
+      "4",
+      "14",
+      "12"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 230,
+    "question": "√256 ni hisoblang.",
+    "options": [
+      "18",
+      "11",
+      "21",
+      "256"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 231,
+    "question": "12x + 2 = -142 tenglamani yeching. x = ?",
+    "options": [
+      "-6",
+      "1",
+      "-12",
+      "-24"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 232,
+    "question": "x² − 2x − 48 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-5",
+      "19",
+      "8",
+      "14"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 233,
+    "question": "21 va 24 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+    "options": [
+      "3",
+      "-3",
+      "5",
+      "-2"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 234,
+    "question": "x² + 7x + 12 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "5",
+      "-3",
+      "-6",
+      "-9"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 235,
+    "question": "4x + (-20) = 16 tenglamani yeching. x = ?",
+    "options": [
+      "9",
+      "-3",
+      "10",
+      "15"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 236,
+    "question": "Avtomobil 49 km/soat tezlik bilan 4 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "196",
+      "237",
+      "174",
+      "159"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 237,
+    "question": "Hisoblang: 16 × 14 + 6² = ?",
+    "options": [
+      "245",
+      "314",
+      "260",
+      "216"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 238,
+    "question": "Hisoblang: 10 × 7 + 13² = ?",
+    "options": [
+      "275",
+      "239",
+      "194",
+      "231"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 239,
+    "question": "60 sonini 9:3 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 9<3 bo'lsa 9 ulushni toping)?",
+    "options": [
+      "15",
+      "16",
+      "18",
+      "21"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 240,
+    "question": "Hisoblang: 15 × 2 − 10 × 10 = ?",
+    "options": [
+      "-70",
+      "-66",
+      "-81",
+      "-56"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 241,
+    "question": "O'lchamlari 8×13×14 (sm) bo'lgan to'g'ri burchakli parallelepipedning hajmini toping (sm³).",
+    "options": [
+      "1284",
+      "1510",
+      "1263",
+      "1456"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 242,
+    "question": "Hisoblang: 15 × 7 − 6 × 9 = ?",
+    "options": [
+      "51",
+      "43",
+      "49",
+      "50"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 243,
+    "question": "Tomonlari 12 sm va 16 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "158",
+      "157",
+      "165",
+      "192"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 244,
+    "question": "11x + 20 = 196 tenglamani yeching. x = ?",
+    "options": [
+      "28",
+      "21",
+      "12",
+      "16"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 245,
+    "question": "2:6 = 15:? proporsiyada noma'lum sonni toping.",
+    "options": [
+      "35",
+      "33",
+      "58",
+      "45"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 246,
+    "question": "32 va 15 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+    "options": [
+      "4",
+      "0",
+      "5",
+      "1"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 247,
+    "question": "Narxi 36000 so'm bo'lgan tovarga 10% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "33739",
+      "31858",
+      "32400",
+      "33120"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 248,
+    "question": "6x − 2 = 112 tenglamani yeching. x = ?",
+    "options": [
+      "29",
+      "-3",
+      "22",
+      "19"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 249,
+    "question": "23 va 73 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+    "options": [
+      "5",
+      "1",
+      "3",
+      "-1"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 250,
+    "question": "O'lchamlari 8×15×12 (sm) bo'lgan to'g'ri burchakli parallelepipedning hajmini toping (sm³).",
+    "options": [
+      "1358",
+      "1303",
+      "1440",
+      "1313"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 251,
+    "question": "26 va 9 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "213",
+      "202",
+      "234",
+      "275"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 252,
+    "question": "Hisoblang: (9 − 7) × (8 + 9) = ?",
+    "options": [
+      "31",
+      "34",
+      "35",
+      "27"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 253,
+    "question": "Avtomobil 70 km/soat tezlik bilan 6 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "420",
+      "368",
+      "454",
+      "349"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 254,
+    "question": "10x + 144 = 324 tenglamani yeching. x = ?",
+    "options": [
+      "18",
+      "30",
+      "5",
+      "20"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 255,
+    "question": "8x + 10 = 162 tenglamani yeching. x = ?",
+    "options": [
+      "19",
+      "9",
+      "7",
+      "40"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 256,
+    "question": "x² + 1x − 132 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "8",
+      "-3",
+      "14",
+      "11"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 257,
+    "question": "754 soni 10% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "773",
+      "859",
+      "829",
+      "798"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 258,
+    "question": "x² + 7x − 44 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-3",
+      "4",
+      "0",
+      "3"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 259,
+    "question": "56 sonini 5:9 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 5<9 bo'lsa 5 ulushni toping)?",
+    "options": [
+      "16",
+      "14",
+      "20",
+      "21"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 260,
+    "question": "9x + 0 = -126 tenglamani yeching. x = ?",
+    "options": [
+      "-12",
+      "-14",
+      "-31",
+      "-28"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 261,
+    "question": "Avtomobil 42 km/soat tezlik bilan 3 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "126",
+      "137",
+      "125",
+      "139"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 262,
+    "question": "Tomonlari 14 sm, 5 sm va 11 sm bo'lgan uchburchakning perimetrini toping (sm).",
+    "options": [
+      "30",
+      "29",
+      "33",
+      "26"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 263,
+    "question": "2, 4, 8, ... geometrik progressiyaning 4-hadini toping.",
+    "options": [
+      "32",
+      "16",
+      "36",
+      "9"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 264,
+    "question": "480 km masofani 3 soatda bosib o'tgan avtomobilning tezligini toping (km/soat).",
+    "options": [
+      "181",
+      "160",
+      "155",
+      "131"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 265,
+    "question": "17 va 86 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+    "options": [
+      "0",
+      "4",
+      "1",
+      "5"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 266,
+    "question": "O'lchamlari 9×14×9 (sm) bo'lgan to'g'ri burchakli parallelepipedning hajmini toping (sm³).",
+    "options": [
+      "1142",
+      "1309",
+      "1179",
+      "1134"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 267,
+    "question": "770 soni 25% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "962",
+      "964",
+      "1031",
+      "860"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 268,
+    "question": "11x − 108 = -9 tenglamani yeching. x = ?",
+    "options": [
+      "17",
+      "15",
+      "-1",
+      "9"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 269,
+    "question": "Agar bir sonning 50% i 89 ga teng bo'lsa, shu son nechchiga teng?",
+    "options": [
+      "181",
+      "158",
+      "178",
+      "171"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 270,
+    "question": "x² − 2x − 99 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "11",
+      "22",
+      "25",
+      "-1"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 271,
+    "question": "120 sonini 8:4 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 8<4 bo'lsa 8 ulushni toping)?",
+    "options": [
+      "36",
+      "42",
+      "38",
+      "40"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 272,
+    "question": "Tomoni 4 sm bo'lgan kvadratning yuzini toping (sm²).",
+    "options": [
+      "14",
+      "16",
+      "18",
+      "24"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 273,
+    "question": "Narxi 38000 so'm bo'lgan tovarga 30% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "25464",
+      "26067",
+      "29871",
+      "26600"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 274,
+    "question": "4, 8, 16, ... geometrik progressiyaning 5-hadini toping.",
+    "options": [
+      "87",
+      "64",
+      "57",
+      "84"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 275,
+    "question": "O'lchamlari 15×14×3 (sm) bo'lgan to'g'ri burchakli parallelepipedning hajmini toping (sm³).",
+    "options": [
+      "569",
+      "630",
+      "675",
+      "530"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 276,
+    "question": "3x − 1 = -31 tenglamani yeching. x = ?",
+    "options": [
+      "-10",
+      "3",
+      "4",
+      "-1"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 277,
+    "question": "Birinchi hadi 2, ayirmasi 6 bo'lgan arifmetik progressiyaning dastlabki 8 ta hadi yig'indisini toping.",
+    "options": [
+      "173",
+      "198",
+      "184",
+      "217"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 278,
+    "question": "3x + 120 = 141 tenglamani yeching. x = ?",
+    "options": [
+      "1",
+      "10",
+      "7",
+      "5"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 279,
+    "question": "135 sonini 8:7 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 8<7 bo'lsa 8 ulushni toping)?",
+    "options": [
+      "68",
+      "54",
+      "55",
+      "63"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 280,
+    "question": "Agar bir sonning 50% i 27 ga teng bo'lsa, shu son nechchiga teng?",
+    "options": [
+      "66",
+      "60",
+      "54",
+      "53"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 281,
+    "question": "x² + 5x − 66 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "6",
+      "3",
+      "1",
+      "11"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 282,
+    "question": "673 soni 50% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "893",
+      "1009",
+      "1138",
+      "926"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 283,
+    "question": "64 sonini 9:7 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 9<7 bo'lsa 9 ulushni toping)?",
+    "options": [
+      "37",
+      "32",
+      "33",
+      "28"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 284,
+    "question": "Hisoblang: 13 × 11 − 5 × 2 = ?",
+    "options": [
+      "133",
+      "160",
+      "130",
+      "108"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 285,
+    "question": "Tomonlari 10 sm, 4 sm va 10 sm bo'lgan uchburchakning perimetrini toping (sm).",
+    "options": [
+      "23",
+      "21",
+      "24",
+      "20"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 286,
+    "question": "11, 18, 25, 32, ... arifmetik progressiyaning 11-hadini toping.",
+    "options": [
+      "88",
+      "99",
+      "77",
+      "81"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 287,
+    "question": "15³ ni hisoblang.",
+    "options": [
+      "3880",
+      "4011",
+      "3375",
+      "3878"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 288,
+    "question": "Narxi 87000 so'm bo'lgan tovarga 30% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "67507",
+      "58794",
+      "60900",
+      "67704"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 289,
+    "question": "Narxi 78000 so'm bo'lgan tovarga 40% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "52421",
+      "46301",
+      "50091",
+      "46800"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 290,
+    "question": "Tomoni 8 sm bo'lgan kvadratning yuzini toping (sm²).",
+    "options": [
+      "67",
+      "64",
+      "79",
+      "73"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 291,
+    "question": "298 soni 25% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "336",
+      "372",
+      "334",
+      "415"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 292,
+    "question": "262 km masofani 2 soatda bosib o'tgan avtomobilning tezligini toping (km/soat).",
+    "options": [
+      "158",
+      "107",
+      "131",
+      "125"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 293,
+    "question": "Tomonlari 13 sm va 6 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "68",
+      "73",
+      "91",
+      "78"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 294,
+    "question": "9x + 28 = 172 tenglamani yeching. x = ?",
+    "options": [
+      "-2",
+      "27",
+      "2",
+      "16"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 295,
+    "question": "35 sonini 4:3 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 4<3 bo'lsa 4 ulushni toping)?",
+    "options": [
+      "19",
+      "16",
+      "15",
+      "14"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 296,
+    "question": "135 sonini 3:6 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 3<6 bo'lsa 3 ulushni toping)?",
+    "options": [
+      "54",
+      "38",
+      "45",
+      "32"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 297,
+    "question": "Avtomobil 55 km/soat tezlik bilan 6 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "290",
+      "286",
+      "330",
+      "293"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 298,
+    "question": "Narxi 22000 so'm bo'lgan tovarga 15% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "16975",
+      "18439",
+      "18915",
+      "18700"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 299,
+    "question": "11x + (28) = 72 tenglamani yeching. x = ?",
+    "options": [
+      "-2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 300,
+    "question": "Birinchi hadi 10, ayirmasi 7 bo'lgan arifmetik progressiyaning dastlabki 13 ta hadi yig'indisini toping.",
+    "options": [
+      "720",
+      "676",
+      "640",
+      "730"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 301,
+    "question": "5x + (-22) = 43 tenglamani yeching. x = ?",
+    "options": [
+      "27",
+      "7",
+      "3",
+      "13"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 302,
+    "question": "4:12 = 11:? proporsiyada noma'lum sonni toping.",
+    "options": [
+      "35",
+      "33",
+      "28",
+      "26"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 303,
+    "question": "379 soni 20% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "459",
+      "421",
+      "454",
+      "489"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 304,
+    "question": "Hisoblang: (20 − 8) × (13 + 8) = ?",
+    "options": [
+      "252",
+      "203",
+      "268",
+      "210"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 305,
+    "question": "11x − 20 = 123 tenglamani yeching. x = ?",
+    "options": [
+      "13",
+      "29",
+      "5",
+      "1"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 306,
+    "question": "Tomoni 20 sm bo'lgan kvadratning yuzini toping (sm²).",
+    "options": [
+      "408",
+      "400",
+      "346",
+      "364"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 307,
+    "question": "Tomonlari 17 sm, 16 sm va 8 sm bo'lgan uchburchakning perimetrini toping (sm).",
+    "options": [
+      "43",
+      "47",
+      "49",
+      "41"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 308,
+    "question": "33 sonini 5:6 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 5<6 bo'lsa 5 ulushni toping)?",
+    "options": [
+      "13",
+      "16",
+      "15",
+      "18"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 309,
+    "question": "Hisoblang: 20 × 8 + 8² = ?",
+    "options": [
+      "219",
+      "182",
+      "206",
+      "224"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 310,
+    "question": "Hozir bolaning yoshi 14, otasining yoshi 35. 15 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "52",
+      "67",
+      "50",
+      "49"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 311,
+    "question": "40 sonini 3:2 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 3<2 bo'lsa 3 ulushni toping)?",
+    "options": [
+      "10",
+      "11",
+      "13",
+      "16"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 312,
+    "question": "Avtomobil 44 km/soat tezlik bilan 5 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "201",
+      "263",
+      "220",
+      "227"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 313,
+    "question": "Hozir bolaning yoshi 16, otasining yoshi 46. 3 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "52",
+      "53",
+      "46",
+      "49"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 314,
+    "question": "84 sonini 4:2 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 4<2 bo'lsa 4 ulushni toping)?",
+    "options": [
+      "32",
+      "21",
+      "33",
+      "28"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 315,
+    "question": "Hisoblang: (10 − 19) × (4 + 6) = ?",
+    "options": [
+      "-111",
+      "-96",
+      "-86",
+      "-90"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 316,
+    "question": "Asosi 12 sm, balandligi 9 sm bo'lgan uchburchakning yuzini toping (sm²).",
+    "options": [
+      "69",
+      "54",
+      "59",
+      "53"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 317,
+    "question": "855 soni 30% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "1155",
+      "1117",
+      "1111",
+      "1141"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 318,
+    "question": "14² ni hisoblang.",
+    "options": [
+      "190",
+      "236",
+      "196",
+      "161"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 319,
+    "question": "Tomonlari 24 sm va 21 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "528",
+      "553",
+      "510",
+      "504"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 320,
+    "question": "Hisoblang: 10 × 4 − 4 × 5 = ?",
+    "options": [
+      "26",
+      "20",
+      "16",
+      "18"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 321,
+    "question": "Hisoblang: 15² − 20 × 11 = ?",
+    "options": [
+      "11",
+      "9",
+      "5",
+      "0"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 322,
+    "question": "8x − 26 = 118 tenglamani yeching. x = ?",
+    "options": [
+      "18",
+      "4",
+      "8",
+      "16"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 323,
+    "question": "x² − 6x + 5 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "14",
+      "5",
+      "4",
+      "6"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 324,
+    "question": "x² + 0x − 100 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "10",
+      "1",
+      "16",
+      "9"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 325,
+    "question": "Hozir bolaning yoshi 10, otasining yoshi 32. 10 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "53",
+      "33",
+      "34",
+      "42"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 326,
+    "question": "x² + 11x + 10 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-1",
+      "-7",
+      "-4",
+      "3"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 327,
+    "question": "Birinchi hadi 6, ayirmasi 9 bo'lgan arifmetik progressiyaning dastlabki 8 ta hadi yig'indisini toping.",
+    "options": [
+      "297",
+      "300",
+      "325",
+      "275"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 328,
+    "question": "Hisoblang: 12² − 9 × 15 = ?",
+    "options": [
+      "12",
+      "11",
+      "9",
+      "14"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 329,
+    "question": "4, 8, 16, ... geometrik progressiyaning 7-hadini toping.",
+    "options": [
+      "191",
+      "318",
+      "301",
+      "256"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 330,
+    "question": "Tomonlari 6 sm va 14 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "73",
+      "71",
+      "81",
+      "84"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 331,
+    "question": "Tomonlari 14 sm, 18 sm va 9 sm bo'lgan uchburchakning perimetrini toping (sm).",
+    "options": [
+      "38",
+      "34",
+      "37",
+      "41"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 332,
+    "question": "∛729 ni hisoblang (kub ildiz).",
+    "options": [
+      "10",
+      "729",
+      "11",
+      "3"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 333,
+    "question": "290 soni 15% ning nechchi qismi 43 ga teng ekanini hisobga olmasdan: 290 ning 15% qancha bo'ladi?",
+    "options": [
+      "50",
+      "43",
+      "51",
+      "41"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 334,
+    "question": "2, 4, 8, ... geometrik progressiyaning 6-hadini toping.",
+    "options": [
+      "63",
+      "45",
+      "40",
+      "64"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 335,
+    "question": "Hisoblang: 3 × 7 + 14² = ?",
+    "options": [
+      "246",
+      "262",
+      "187",
+      "217"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 336,
+    "question": "405 km masofani 3 soatda bosib o'tgan avtomobilning tezligini toping (km/soat).",
+    "options": [
+      "135",
+      "112",
+      "113",
+      "123"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 337,
+    "question": "Birinchi hadi 4, ayirmasi 10 bo'lgan arifmetik progressiyaning dastlabki 10 ta hadi yig'indisini toping.",
+    "options": [
+      "496",
+      "490",
+      "551",
+      "406"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 338,
+    "question": "Asosi 22 sm, balandligi 18 sm bo'lgan uchburchakning yuzini toping (sm²).",
+    "options": [
+      "208",
+      "158",
+      "198",
+      "206"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 339,
+    "question": "Hisoblang: 14 × 3 − 15 × 9 = ?",
+    "options": [
+      "-101",
+      "-108",
+      "-93",
+      "-83"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 340,
+    "question": "Hisoblang: 18 × 8 − 4 × 7 = ?",
+    "options": [
+      "132",
+      "112",
+      "96",
+      "116"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 341,
+    "question": "Tomoni 6 sm bo'lgan kvadratning yuzini toping (sm²).",
+    "options": [
+      "44",
+      "36",
+      "33",
+      "43"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 342,
+    "question": "4x + 42 = 82 tenglamani yeching. x = ?",
+    "options": [
+      "4",
+      "10",
+      "2",
+      "5"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 343,
+    "question": "Hisoblang: 8² − 4 × 8 = ?",
+    "options": [
+      "25",
+      "32",
+      "28",
+      "39"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 344,
+    "question": "143 sonini 9:4 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 9<4 bo'lsa 9 ulushni toping)?",
+    "options": [
+      "47",
+      "36",
+      "44",
+      "38"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 345,
+    "question": "8, 19, 30, 41, ... arifmetik progressiyaning 19-hadini toping.",
+    "options": [
+      "219",
+      "206",
+      "170",
+      "194"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 346,
+    "question": "144 sonini 4:8 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 4<8 bo'lsa 4 ulushni toping)?",
+    "options": [
+      "46",
+      "48",
+      "45",
+      "62"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 347,
+    "question": "Hisoblang: 5 × 2 − 13 × 6 = ?",
+    "options": [
+      "-71",
+      "-66",
+      "-68",
+      "-73"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 348,
+    "question": "Hisoblang: (17 − 2) × (7 + 6) = ?",
+    "options": [
+      "195",
+      "177",
+      "230",
+      "163"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 349,
+    "question": "Hisoblang: 5 × 20 + 5² = ?",
+    "options": [
+      "125",
+      "134",
+      "111",
+      "105"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 350,
+    "question": "Tomonlari 21 sm va 18 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "378",
+      "340",
+      "410",
+      "330"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 351,
+    "question": "∛8 ni hisoblang (kub ildiz).",
+    "options": [
+      "4",
+      "8",
+      "-1",
+      "5"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 352,
+    "question": "Hisoblang: 2 × 19 − 2 × 7 = ?",
+    "options": [
+      "24",
+      "19",
+      "22",
+      "17"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 353,
+    "question": "Hisoblang: (11 − 19) × (2 + 10) = ?",
+    "options": [
+      "-117",
+      "-96",
+      "-111",
+      "-104"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 354,
+    "question": "x² + 1x − 90 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-2",
+      "9",
+      "0",
+      "11"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 355,
+    "question": "Agar bir sonning 10% i 70 ga teng bo'lsa, shu son nechchiga teng?",
+    "options": [
+      "581",
+      "757",
+      "700",
+      "805"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 356,
+    "question": "Hisoblang: 3 × 13 − 5 × 12 = ?",
+    "options": [
+      "-24",
+      "-23",
+      "-21",
+      "-16"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 357,
+    "question": "456 soni 30% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "654",
+      "561",
+      "592",
+      "618"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 358,
+    "question": "2, 6, 18, ... geometrik progressiyaning 5-hadini toping.",
+    "options": [
+      "136",
+      "195",
+      "119",
+      "162"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 359,
+    "question": "Birinchi hadi 10, ayirmasi 10 bo'lgan arifmetik progressiyaning dastlabki 7 ta hadi yig'indisini toping.",
+    "options": [
+      "244",
+      "280",
+      "334",
+      "281"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 360,
+    "question": "O'lchamlari 12×12×6 (sm) bo'lgan to'g'ri burchakli parallelepipedning hajmini toping (sm³).",
+    "options": [
+      "864",
+      "880",
+      "1005",
+      "992"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 361,
+    "question": "Avtomobil 41 km/soat tezlik bilan 5 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "183",
+      "205",
+      "232",
+      "191"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 362,
+    "question": "Hisoblang: 15² − 17 × 2 = ?",
+    "options": [
+      "200",
+      "165",
+      "202",
+      "191"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 363,
+    "question": "6x − 70 = -46 tenglamani yeching. x = ?",
+    "options": [
+      "6",
+      "9",
+      "4",
+      "12"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 364,
+    "question": "12x + (27) = -117 tenglamani yeching. x = ?",
+    "options": [
+      "-14",
+      "4",
+      "-12",
+      "-26"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 365,
+    "question": "4, 8, 16, ... geometrik progressiyaning 4-hadini toping.",
+    "options": [
+      "19",
+      "32",
+      "25",
+      "30"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 366,
+    "question": "Birinchi hadi 12, ayirmasi 7 bo'lgan arifmetik progressiyaning dastlabki 6 ta hadi yig'indisini toping.",
+    "options": [
+      "215",
+      "177",
+      "212",
+      "213"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 367,
+    "question": "4:6 = 4:? proporsiyada noma'lum sonni toping.",
+    "options": [
+      "6",
+      "3",
+      "5",
+      "9"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 368,
+    "question": "5, 10, 20, ... geometrik progressiyaning 6-hadini toping.",
+    "options": [
+      "147",
+      "143",
+      "182",
+      "160"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 369,
+    "question": "6² ni hisoblang.",
+    "options": [
+      "36",
+      "24",
+      "38",
+      "46"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 370,
+    "question": "Hisoblang: (8 − 12) × (5 + 6) = ?",
+    "options": [
+      "-42",
+      "-44",
+      "-36",
+      "-55"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 371,
+    "question": "Asosi 8 sm, balandligi 19 sm bo'lgan uchburchakning yuzini toping (sm²).",
+    "options": [
+      "85",
+      "76",
+      "92",
+      "66"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 372,
+    "question": "Tomonlari 18 sm, 13 sm va 8 sm bo'lgan uchburchakning perimetrini toping (sm).",
+    "options": [
+      "39",
+      "43",
+      "32",
+      "44"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 373,
+    "question": "Hozir bolaning yoshi 11, otasining yoshi 37. 11 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "42",
+      "48",
+      "62",
+      "45"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 374,
+    "question": "12:9 = 20:? proporsiyada noma'lum sonni toping.",
+    "options": [
+      "10",
+      "18",
+      "15",
+      "12"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 375,
+    "question": "Tomonlari 9 sm, 7 sm va 11 sm bo'lgan uchburchakning perimetrini toping (sm).",
+    "options": [
+      "27",
+      "20",
+      "29",
+      "33"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 376,
+    "question": "600 km masofani 6 soatda bosib o'tgan avtomobilning tezligini toping (km/soat).",
+    "options": [
+      "82",
+      "100",
+      "113",
+      "102"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 377,
+    "question": "2x + (5) = 7 tenglamani yeching. x = ?",
+    "options": [
+      "3",
+      "1",
+      "-4",
+      "-2"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 378,
+    "question": "4:12 = 6:? proporsiyada noma'lum sonni toping.",
+    "options": [
+      "14",
+      "24",
+      "18",
+      "13"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 379,
+    "question": "5, 15, 45, ... geometrik progressiyaning 4-hadini toping.",
+    "options": [
+      "168",
+      "116",
+      "135",
+      "167"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 380,
+    "question": "10x + (18) = 118 tenglamani yeching. x = ?",
+    "options": [
+      "0",
+      "10",
+      "5",
+      "11"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 381,
+    "question": "44 sonini 4:7 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 4<7 bo'lsa 4 ulushni toping)?",
+    "options": [
+      "22",
+      "16",
+      "14",
+      "13"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 382,
+    "question": "√64 ni hisoblang.",
+    "options": [
+      "6",
+      "11",
+      "64",
+      "12"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 383,
+    "question": "Hozir bolaning yoshi 8, otasining yoshi 29. 11 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "40",
+      "51",
+      "34",
+      "41"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 384,
+    "question": "Hisoblang: 2² − 7 × 13 = ?",
+    "options": [
+      "-82",
+      "-98",
+      "-90",
+      "-87"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 385,
+    "question": "410 soni 65% ning nechchi qismi 266 ga teng ekanini hisobga olmasdan: 410 ning 65% qancha bo'ladi?",
+    "options": [
+      "266",
+      "263",
+      "233",
+      "220"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 386,
+    "question": "243 soni 30% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "294",
+      "315",
+      "285",
+      "352"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 387,
+    "question": "Narxi 27000 so'm bo'lgan tovarga 20% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "23136",
+      "21600",
+      "19424",
+      "22197"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 388,
+    "question": "Tomonlari 12 sm va 26 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "280",
+      "312",
+      "316",
+      "345"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 389,
+    "question": "x² + 13x + 40 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-5",
+      "1",
+      "-15",
+      "2"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 390,
+    "question": "Hisoblang: 13² − 13 × 5 = ?",
+    "options": [
+      "98",
+      "84",
+      "104",
+      "86"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 391,
+    "question": "550 soni 65% ning nechchi qismi 357 ga teng ekanini hisobga olmasdan: 550 ning 65% qancha bo'ladi?",
+    "options": [
+      "414",
+      "330",
+      "329",
+      "357"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 392,
+    "question": "Tomonlari 11 sm va 15 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "165",
+      "176",
+      "143",
+      "166"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 393,
+    "question": "Hozir bolaning yoshi 14, otasining yoshi 39. 8 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "42",
+      "41",
+      "57",
+      "47"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 394,
+    "question": "160 sonini 4 ga bo'lganda hosil bo'lgan natijani toping.",
+    "options": [
+      "33",
+      "40",
+      "50",
+      "43"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 395,
+    "question": "Narxi 63000 so'm bo'lgan tovarga 30% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "46695",
+      "44100",
+      "49424",
+      "41408"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 396,
+    "question": "Hisoblang: 15 × 14 + 12² = ?",
+    "options": [
+      "406",
+      "381",
+      "354",
+      "315"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 397,
+    "question": "Hozir bolaning yoshi 16, otasining yoshi 37. 6 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "37",
+      "43",
+      "46",
+      "48"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 398,
+    "question": "Agar bir sonning 60% i 45 ga teng bo'lsa, shu son nechchiga teng?",
+    "options": [
+      "75",
+      "79",
+      "95",
+      "90"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 399,
+    "question": "4x + 2 = -50 tenglamani yeching. x = ?",
+    "options": [
+      "-24",
+      "-13",
+      "-8",
+      "-7"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 400,
+    "question": "Tomonlari 6 sm va 25 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "132",
+      "150",
+      "176",
+      "175"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 401,
+    "question": "2x + 33 = 13 tenglamani yeching. x = ?",
+    "options": [
+      "-10",
+      "0",
+      "-18",
+      "-23"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 402,
+    "question": "x² + 3x − 10 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "7",
+      "2",
+      "5",
+      "-1"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 403,
+    "question": "35 va 17 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 404,
+    "question": "14, 17, 20, 23, ... arifmetik progressiyaning 10-hadini toping.",
+    "options": [
+      "37",
+      "33",
+      "41",
+      "34"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 405,
+    "question": "9³ ni hisoblang.",
+    "options": [
+      "729",
+      "623",
+      "579",
+      "773"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 406,
+    "question": "x² + 9x − 22 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "4",
+      "2",
+      "-3",
+      "6"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 407,
+    "question": "Hisoblang: (3 + 10) × 15 − 9 = ?",
+    "options": [
+      "191",
+      "160",
+      "186",
+      "176"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 408,
+    "question": "662 soni 10% ga oshirilsa, natija qancha bo'ladi?",
+    "options": [
+      "680",
+      "649",
+      "728",
+      "738"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 409,
+    "question": "66 sonini 4:7 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 4<7 bo'lsa 4 ulushni toping)?",
+    "options": [
+      "31",
+      "32",
+      "24",
+      "19"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 410,
+    "question": "x² + 0x − 81 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "8",
+      "2",
+      "17",
+      "9"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 411,
+    "question": "√289 ni hisoblang.",
+    "options": [
+      "18",
+      "22",
+      "289",
+      "24"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 412,
+    "question": "Agar bir sonning 50% i 18 ga teng bo'lsa, shu son nechchiga teng?",
+    "options": [
+      "48",
+      "36",
+      "37",
+      "42"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 413,
+    "question": "Avtomobil 46 km/soat tezlik bilan 7 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "287",
+      "335",
+      "322",
+      "288"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 414,
+    "question": "√36 ni hisoblang.",
+    "options": [
+      "10",
+      "36",
+      "2",
+      "5"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 415,
+    "question": "12x − 35 = 49 tenglamani yeching. x = ?",
+    "options": [
+      "11",
+      "7",
+      "3",
+      "16"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 416,
+    "question": "9x + (-13) = -4 tenglamani yeching. x = ?",
+    "options": [
+      "6",
+      "3",
+      "-4",
+      "1"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 417,
+    "question": "Avtomobil 82 km/soat tezlik bilan 6 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "438",
+      "492",
+      "535",
+      "485"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 418,
+    "question": "159 sonini 3 ga bo'lganda hosil bo'lgan natijani toping.",
+    "options": [
+      "45",
+      "58",
+      "50",
+      "53"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 419,
+    "question": "Hisoblang: 16 × 10 − 6 × 6 = ?",
+    "options": [
+      "113",
+      "117",
+      "100",
+      "124"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 420,
+    "question": "10² ni hisoblang.",
+    "options": [
+      "110",
+      "100",
+      "118",
+      "77"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 421,
+    "question": "11 va 27 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+    "options": [
+      "1",
+      "5",
+      "-2",
+      "2"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 422,
+    "question": "Narxi 51000 so'm bo'lgan tovarga 15% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "42787",
+      "38546",
+      "41441",
+      "43350"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 423,
+    "question": "Hisoblang: 6 × 10 + 3² = ?",
+    "options": [
+      "69",
+      "76",
+      "85",
+      "60"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 424,
+    "question": "x² + 0x − 36 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-4",
+      "6",
+      "-1",
+      "1"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 425,
+    "question": "Avtomobil 89 km/soat tezlik bilan 3 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "238",
+      "300",
+      "215",
+      "267"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 426,
+    "question": "Tomonlari 20 sm va 8 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "160",
+      "152",
+      "146",
+      "163"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 427,
+    "question": "Narxi 82000 so'm bo'lgan tovarga 15% chegirma qilinsa, yangi narxi qancha bo'ladi?",
+    "options": [
+      "69700",
+      "77636",
+      "77161",
+      "75147"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 428,
+    "question": "5x + 16 = 41 tenglamani yeching. x = ?",
+    "options": [
+      "8",
+      "5",
+      "0",
+      "-4"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 429,
+    "question": "x² − 16x + 63 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "9",
+      "5",
+      "-5",
+      "1"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 430,
+    "question": "Hisoblang: (4 − 14) × (8 + 11) = ?",
+    "options": [
+      "-168",
+      "-198",
+      "-154",
+      "-190"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 431,
+    "question": "4x − 10 = -22 tenglamani yeching. x = ?",
+    "options": [
+      "-6",
+      "-8",
+      "-3",
+      "1"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 432,
+    "question": "√169 ni hisoblang.",
+    "options": [
+      "8",
+      "17",
+      "169",
+      "7"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 433,
+    "question": "4x + 162 = 222 tenglamani yeching. x = ?",
+    "options": [
+      "15",
+      "13",
+      "20",
+      "8"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 434,
+    "question": "23 va 29 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "738",
+      "667",
+      "764",
+      "785"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 435,
+    "question": "9x + 162 = 279 tenglamani yeching. x = ?",
+    "options": [
+      "13",
+      "23",
+      "1",
+      "27"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 436,
+    "question": "Avtomobil 78 km/soat tezlik bilan 6 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "468",
+      "461",
+      "548",
+      "436"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 437,
+    "question": "19, 25, 31, 37, ... arifmetik progressiyaning 6-hadini toping.",
+    "options": [
+      "49",
+      "43",
+      "48",
+      "57"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 438,
+    "question": "Hozir bolaning yoshi 15, otasining yoshi 35. 8 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "39",
+      "52",
+      "34",
+      "43"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 439,
+    "question": "Tomonlari 4 sm va 22 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "88",
+      "87",
+      "86",
+      "95"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 440,
+    "question": "Hozir bolaning yoshi 13, otasining yoshi 37. 8 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "45",
+      "34",
+      "37",
+      "43"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 441,
+    "question": "9x + (38) = 173 tenglamani yeching. x = ?",
+    "options": [
+      "22",
+      "-3",
+      "15",
+      "14"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 442,
+    "question": "Tomoni 18 sm bo'lgan kvadratning yuzini toping (sm²).",
+    "options": [
+      "332",
+      "271",
+      "391",
+      "324"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 443,
+    "question": "Hozir bolaning yoshi 16, otasining yoshi 40. 15 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "55",
+      "48",
+      "38",
+      "60"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 444,
+    "question": "Hisoblang: (10 − 3) × (3 + 12) = ?",
+    "options": [
+      "94",
+      "105",
+      "84",
+      "107"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 445,
+    "question": "Hisoblang: 6 × 19 + 2² = ?",
+    "options": [
+      "116",
+      "130",
+      "104",
+      "118"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 446,
+    "question": "Tomonlari 10 sm, 8 sm va 17 sm bo'lgan uchburchakning perimetrini toping (sm).",
+    "options": [
+      "36",
+      "34",
+      "40",
+      "35"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 447,
+    "question": "Tomoni 12 sm bo'lgan kvadratning yuzini toping (sm²).",
+    "options": [
+      "154",
+      "147",
+      "166",
+      "144"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 448,
+    "question": "x² + 14x + 48 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "4",
+      "-6",
+      "-2",
+      "-14"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 449,
+    "question": "Agar bir sonning 20% i 19 ga teng bo'lsa, shu son nechchiga teng?",
+    "options": [
+      "83",
+      "95",
+      "87",
+      "119"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 450,
+    "question": "Avtomobil 56 km/soat tezlik bilan 4 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "218",
+      "178",
+      "265",
+      "224"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 451,
+    "question": "4, 12, 36, ... geometrik progressiyaning 6-hadini toping.",
+    "options": [
+      "872",
+      "972",
+      "835",
+      "807"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 452,
+    "question": "Hisoblang: 7 × 7 − 8 × 2 = ?",
+    "options": [
+      "40",
+      "31",
+      "28",
+      "33"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 453,
+    "question": "x² + 11x + 24 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "1",
+      "-8",
+      "0",
+      "-3"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 454,
+    "question": "11, 14, 17, 20, ... arifmetik progressiyaning 18-hadini toping.",
+    "options": [
+      "70",
+      "63",
+      "49",
+      "62"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 455,
+    "question": "Hozir bolaning yoshi 10, otasining yoshi 36. 7 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "43",
+      "34",
+      "45",
+      "35"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 456,
+    "question": "Hozir bolaning yoshi 10, otasining yoshi 40. 3 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "42",
+      "48",
+      "43",
+      "40"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 457,
+    "question": "Tomonlari 21 sm va 29 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "702",
+      "638",
+      "641",
+      "609"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 458,
+    "question": "4x + 0 = -44 tenglamani yeching. x = ?",
+    "options": [
+      "-8",
+      "-11",
+      "-24",
+      "-3"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 459,
+    "question": "Asosi 19 sm, balandligi 12 sm bo'lgan uchburchakning yuzini toping (sm²).",
+    "options": [
+      "116",
+      "114",
+      "133",
+      "135"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 460,
+    "question": "9x + 26 = -10 tenglamani yeching. x = ?",
+    "options": [
+      "-9",
+      "4",
+      "0",
+      "-4"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 461,
+    "question": "224 km masofani 2 soatda bosib o'tgan avtomobilning tezligini toping (km/soat).",
+    "options": [
+      "137",
+      "123",
+      "112",
+      "108"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 462,
+    "question": "Birinchi hadi 9, ayirmasi 5 bo'lgan arifmetik progressiyaning dastlabki 8 ta hadi yig'indisini toping.",
+    "options": [
+      "168",
+      "212",
+      "241",
+      "200"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 463,
+    "question": "√196 ni hisoblang.",
+    "options": [
+      "9",
+      "196",
+      "16",
+      "11"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 464,
+    "question": "136 km masofani 4 soatda bosib o'tgan avtomobilning tezligini toping (km/soat).",
+    "options": [
+      "33",
+      "35",
+      "43",
+      "34"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 465,
+    "question": "68 sonini 9:8 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 9<8 bo'lsa 9 ulushni toping)?",
+    "options": [
+      "23",
+      "26",
+      "32",
+      "24"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 466,
+    "question": "130 sonini 4:9 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 4<9 bo'lsa 4 ulushni toping)?",
+    "options": [
+      "33",
+      "28",
+      "40",
+      "29"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 467,
+    "question": "203 sonini 7 ga bo'lganda hosil bo'lgan natijani toping.",
+    "options": [
+      "34",
+      "21",
+      "30",
+      "29"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 468,
+    "question": "Hisoblang: (12 + 15) × 11 − 10 = ?",
+    "options": [
+      "241",
+      "345",
+      "270",
+      "287"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 469,
+    "question": "O'lchamlari 12×10×14 (sm) bo'lgan to'g'ri burchakli parallelepipedning hajmini toping (sm³).",
+    "options": [
+      "1459",
+      "1761",
+      "1369",
+      "1680"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 470,
+    "question": "Hisoblang: (5 + 3) × 8 − 7 = ?",
+    "options": [
+      "48",
+      "57",
+      "60",
+      "53"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 471,
+    "question": "x² − 2x − 35 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "19",
+      "4",
+      "10",
+      "7"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 472,
+    "question": "x² + 8x − 33 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "-5",
+      "9",
+      "0",
+      "3"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 473,
+    "question": "Hisoblang: (14 − 10) × (10 + 10) = ?",
+    "options": [
+      "80",
+      "89",
+      "66",
+      "83"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 474,
+    "question": "√4 ni hisoblang.",
+    "options": [
+      "0",
+      "3",
+      "1",
+      "4"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 475,
+    "question": "376 sonini 8 ga bo'lganda hosil bo'lgan natijani toping.",
+    "options": [
+      "40",
+      "42",
+      "38",
+      "47"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 476,
+    "question": "Hisoblang: 6 × 17 + 13² = ?",
+    "options": [
+      "302",
+      "298",
+      "241",
+      "271"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 477,
+    "question": "x² − 14x + 40 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "16",
+      "10",
+      "-1",
+      "22"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 478,
+    "question": "156 sonini 6:7 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 6<7 bo'lsa 6 ulushni toping)?",
+    "options": [
+      "56",
+      "72",
+      "83",
+      "78"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 479,
+    "question": "Hozir bolaning yoshi 9, otasining yoshi 35. 11 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "46",
+      "49",
+      "41",
+      "34"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 480,
+    "question": "Hisoblang: 2² − 8 × 8 = ?",
+    "options": [
+      "-54",
+      "-60",
+      "-49",
+      "-73"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 481,
+    "question": "Tomonlari 5 sm va 11 sm bo'lgan to'g'ri to'rtburchakning yuzini toping (sm²).",
+    "options": [
+      "45",
+      "63",
+      "55",
+      "67"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 482,
+    "question": "Avtomobil 73 km/soat tezlik bilan 2 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "146",
+      "149",
+      "130",
+      "176"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 483,
+    "question": "x² + 1x − 30 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "5",
+      "2",
+      "9",
+      "15"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 484,
+    "question": "70 va 26 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+    "options": [
+      "2",
+      "0",
+      "7",
+      "-1"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 485,
+    "question": "4x − 31 = -63 tenglamani yeching. x = ?",
+    "options": [
+      "-20",
+      "-8",
+      "-6",
+      "3"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 486,
+    "question": "15, 19, 23, 27, ... arifmetik progressiyaning 9-hadini toping.",
+    "options": [
+      "51",
+      "47",
+      "38",
+      "44"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 487,
+    "question": "x² − 1x − 30 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "6",
+      "13",
+      "4",
+      "17"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 488,
+    "question": "90 sonini 7:2 nisbatda ikkiga bo'lganda, kichik ulush qanchaga teng (agar 7<2 bo'lsa 7 ulushni toping)?",
+    "options": [
+      "22",
+      "17",
+      "20",
+      "15"
+    ],
+    "correct_option_index": 2
+  },
+  {
+    "id": 489,
+    "question": "Avtomobil 86 km/soat tezlik bilan 8 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "688",
+      "570",
+      "699",
+      "733"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 490,
+    "question": "4:8 = 20:? proporsiyada noma'lum sonni toping.",
+    "options": [
+      "40",
+      "53",
+      "46",
+      "27"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 491,
+    "question": "Hisoblang: (11 − 18) × (6 + 12) = ?",
+    "options": [
+      "-113",
+      "-108",
+      "-133",
+      "-126"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 492,
+    "question": "560 soni 45% ning nechchi qismi 252 ga teng ekanini hisobga olmasdan: 560 ning 45% qancha bo'ladi?",
+    "options": [
+      "229",
+      "252",
+      "242",
+      "267"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 493,
+    "question": "20 va 20 sonlarining eng kichik umumiy bo'linuvchisini (EKUK) toping.",
+    "options": [
+      "12",
+      "13",
+      "27",
+      "20"
+    ],
+    "correct_option_index": 3
+  },
+  {
+    "id": 494,
+    "question": "Tomoni 5 sm bo'lgan kvadratning yuzini toping (sm²).",
+    "options": [
+      "25",
+      "27",
+      "30",
+      "26"
+    ],
+    "correct_option_index": 0
+  },
+  {
+    "id": 495,
+    "question": "Hozir bolaning yoshi 16, otasining yoshi 46. 10 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "44",
+      "56",
+      "46",
+      "69"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 496,
+    "question": "Avtomobil 79 km/soat tezlik bilan 8 soat yursa, qancha masofa bosib o'tadi (km)?",
+    "options": [
+      "634",
+      "632",
+      "696",
+      "702"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 497,
+    "question": "290 soni 65% ning nechchi qismi 188 ga teng ekanini hisobga olmasdan: 290 ning 65% qancha bo'ladi?",
+    "options": [
+      "163",
+      "188",
+      "182",
+      "218"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 498,
+    "question": "9x − 4 = 113 tenglamani yeching. x = ?",
+    "options": [
+      "19",
+      "13",
+      "8",
+      "15"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 499,
+    "question": "Hozir bolaning yoshi 10, otasining yoshi 32. 6 yildan keyin otasining yoshi qancha bo'ladi?",
+    "options": [
+      "45",
+      "38",
+      "39",
+      "37"
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": 500,
+    "question": "x² − 17x + 72 = 0 tenglamaning ildizlaridan kattasini toping.",
+    "options": [
+      "21",
+      "9",
+      "16",
+      "22"
+    ],
+    "correct_option_index": 1
+  }
+]
